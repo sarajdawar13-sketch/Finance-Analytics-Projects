@@ -42,4 +42,3 @@ I'm Saraj, learning finance and data analytics by building projects.
 
 - LinkedIn: [Saraj Dawar](https://www.linkedin.com/in/saraj-dawar-161517275/)
 - Email: [sarajdawar13@gmail.com](mailto:sarajdawar13@gmail.com)
-- Email: [sarajdawar13@gmail.com](mailto:sarajdawar13@gmail.com)
