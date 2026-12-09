@@ -13,7 +13,7 @@ A collection of finance and investment analysis projects built using **Excel** a
 
 | # | Project | Tools | What it does |
 |---|---------|-------|--------------|
-| 1 | Coming soon | | |
+| 1 | [Stock Analysis and Portfolio Simulation](./01-Stock-Analysis-and-Portfolio-Simulation) | Python, pandas, Plotly | Analyses 10 US stocks and uses 10,000 Monte Carlo simulations to find the portfolio with the best Sharpe ratio (0.82) |
 
 *New projects are added as I complete them.*
 
@@ -22,17 +22,6 @@ A collection of finance and investment analysis projects built using **Excel** a
 - **Excel:** pivot tables, XLOOKUP, charts, dashboards
 - **Finance:** ratio analysis, returns, risk metrics
 
-## Repository structure
-```
-Finance-Analytics-Projects/
-├── 01-project-name/
-│   ├── README.md
-│   ├── analysis.py or model.xlsx
-│   ├── data/
-│   └── screenshots/
-├── 02-project-name/
-└── README.md
-```
 
 ## Data and privacy
 All datasets are public or sample data. No real personal or company information is included.
